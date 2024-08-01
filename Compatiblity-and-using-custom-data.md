@@ -14,6 +14,7 @@ As for the contents of this json, you simply specify the texture, main uv, left 
   "size": [0, 0]
 }
 ```
+Size corresponds to the size of the texture in pixels.
 
 ![image](https://github.com/user-attachments/assets/896a8391-98dc-4783-9adf-d8c615257e05)
 

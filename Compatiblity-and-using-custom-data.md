@@ -11,6 +11,7 @@ the file should be named and located as this:
   "left_uv": [0, 0],
   "right_uv": [0, 0],
   "size": [0, 0]
-}```
+}
+```
 
 ### You can find example here of Ad Astra jetsuit: [texture](https://github.com/terrarium-earth/Ad-Astra/blob/1.20.x/common/src/main/resources/assets/ad_astra/textures/entity/armor/jet_suit.png) and [json](https://github.com/MayaqqDev/Estrogen/blob/83246c259f2e2dfa8face98cc0970c071c2e143b/common/src/main/resources/assets/ad_astra/estrogen_armor_data/jet_suit.json#L4)

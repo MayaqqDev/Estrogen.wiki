@@ -51,3 +51,5 @@ Congratulations! You have successfully produced estrogen! 🎉
 With this, you can dump it into a bucket and place it in your world, spout it onto a cookie to create [estrogen pills], achieve self-realization, and much more.
 
 ![Showcasing various essential recipes and items that utilize liquid estrogen](https://github.com/user-attachments/assets/8cc56091-f726-4263-a3ec-4d109c1150a5)
+
+A list of the mod's blocks and items [can be found here], however it's recommended to discover things for yourself! There are many secrets and easter eggs hidden throughout.

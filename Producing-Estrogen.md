@@ -40,7 +40,7 @@ Everything up to this point could be done without much effort. **However, this i
 As seen above, centrifuges can be chained together to increase the production speed of your estrogen.
 
 > [!WARNING]
-> The required revolutions per minute can be configured by the mod pack or server! This may affect how many stress units used by the centrifuge. Check with the developers if you suspect that this value has been changed.
+> Mod packs or servers can modify the required revolutions per minute! This may affect how many stress units used by the centrifuge. Check with the developers if you suspect that this value has been changed.
 
 > [!TIP]
 > Not working? Use [a speedometer](https://create.fandom.com/wiki/Speedometer) to ensure the centrifuge is spinning at the required speed.

@@ -30,4 +30,4 @@ The centrifuge will always use stress units while connected, varying by rotation
 | 1.0.0   | Released with the mod. |
 
 # Trivia
-This process is based on [real-world processes to manufacture estrogens from pregnant mares](https://pubmed.ncbi.nlm.nih.gov/23974785/). This method is not a common practice anymore, though it's an entertaining way to add estrogen production to Minecraft!
+The centrifugal process is based on [real-world processes to manufacture estrogens from pregnant mares](https://pubmed.ncbi.nlm.nih.gov/23974785/). This method is not a common practice anymore, though it's an entertaining way to add estrogen production to Minecraft!

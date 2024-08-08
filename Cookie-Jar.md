@@ -29,6 +29,6 @@ The cookie insertion sound effect pitch varies depending on how full the cookie 
 # History
 | Version | Changes |
 | ------- | ------- |
-| 4.3.0 (unreleased) | New sound effects recorded by erora. |
+| 4.3.0 (unreleased) | New sound effects recorded by erora.<br/>Fixed item inventory desync |
 | 4.2.7   | Created recipe to craft the cookie jar. |
 | 4.2.0   | Added to the mod. |

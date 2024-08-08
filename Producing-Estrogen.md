@@ -3,7 +3,7 @@ This guide assumes that you already understand the fundamentals of Create. If yo
 Due to the complexity of Create: Estrogen and Create itself, we recommend the use of a recipe viewer such as [EMI](https://modrinth.com/mod/emi). Recipes will be presented as required, however there's much more to offer to the mod than what's outlined in this guide.
 
 # First Steps
-All good estrogen farms start with one vital ingredient: [horse urine]. This is obtained by right-clicking a horse with an empty bottle. *There isn't any cooldown, but please be ethical...*
+All good estrogen farms start with one vital ingredient: [[horse urine|Horse Urine]]. This is obtained by right-clicking a horse with an empty bottle. *There isn't any cooldown, but please be ethical...*
 
 ![Manually extracting urine from a horse using an empty glass bottle](https://github.com/user-attachments/assets/f3a61624-22fa-452c-92ad-eb5a35b9f5d6)
 
@@ -19,7 +19,7 @@ Once you've extracted a decent amount of horse urine, use [an item drain](https:
 
 ![Emptying horse urine bottles through an item drain](https://github.com/user-attachments/assets/64570ffc-ebc6-4b17-88f5-4996f32b5d07)
 
-From there, you'll need to set up [a basin](https://create.fandom.com/wiki/Basin) with [a mechanical mixer](https://create.fandom.com/wiki/Mechanical_Mixer). Dump the horse urine into the basin, along with [a list filter](https://create.fandom.com/wiki/Filter). When mixed, this will produce a filthy [used list filter] and [filtrated horse urine]. To clean the used list filter, place it on [a depot](https://create.fandom.com/wiki/Depot) under [a spout](https://create.fandom.com/wiki/Spout) filled with water.
+From there, you'll need to set up [a basin](https://create.fandom.com/wiki/Basin) with [a mechanical mixer](https://create.fandom.com/wiki/Mechanical_Mixer). Dump the horse urine into the basin, along with [a list filter](https://create.fandom.com/wiki/Filter). When mixed, this will produce a filthy [[used list filter|Used List Filter]] and [[filtrated horse urine|Horse Urine]]. To clean the used list filter, place it on [a depot](https://create.fandom.com/wiki/Depot) under [a spout](https://create.fandom.com/wiki/Spout) filled with water.
 
 ![Filtering horse urine with a basin and mechanical mixer, then washing the used list filter under a water spout](https://github.com/user-attachments/assets/41d4c2a7-13c4-4634-81da-6e90b9bdb0bd)
 
@@ -33,7 +33,7 @@ Now, move the filtrated horse urine into a tank.
 # High Speed
 Everything up to this point could be done without much effort. **However, this is where things get serious.** You'll need at least 2048 stress units available to continue. This could be done with [a windmill](https://create.fandom.com/wiki/Windmill), plenty of [water wheels](https://create.fandom.com/wiki/Water_Wheel), [a steam engine](https://create.fandom.com/wiki/Steam_Engine), etc. As such, we've moved our demonstration to a more fitting location.
 
-[The centrifuge] **requires** a speed of 256 revolutions per minute! This is the maximum speed of vanilla Create. Due to this requirement, it will *always* use the 2048 stress units when connected. Place it on top of a tank containing filtrated horse urine, then an empty tank on top of the centrifuge. If done right, you'll see the filtrated horse urine in the lower half, and a blue fluid in the upper half of the centrifuge. The upper tank will now slowly start to fill with [liquid estrogen]!
+[[The centrifuge|Centrifuge]] **requires** a speed of 256 revolutions per minute! This is the maximum speed of vanilla Create. Due to this requirement, it will *always* use the 2048 stress units when connected. Place it on top of a tank containing filtrated horse urine, then an empty tank on top of the centrifuge. If done right, you'll see the filtrated horse urine in the lower half, and a blue fluid in the upper half of the centrifuge. The upper tank will now slowly start to fill with [[liquid estrogen|Liquid Estrogen]]!
 
 ![Using a centrifuge to convert filtrated horse urine into liquid estrogen, then chaining two together](https://github.com/user-attachments/assets/04c44de2-ee8f-44c0-8496-dd4395c2891f)
 
@@ -48,8 +48,8 @@ As seen above, centrifuges can be chained together to increase the production sp
 # The Summit
 Congratulations! You have successfully produced estrogen! 🎉
 
-With this, you can dump it into a bucket and place it in your world, spout it onto a cookie to create [estrogen pills], achieve self-realization, and much more.
+With this, you can dump it into a bucket and place it in your world, spout it onto a cookie to create [[estrogen pills|Estrogen Pills]], achieve self-realization, and much more.
 
 ![Showcasing various essential recipes and items that utilize liquid estrogen](https://github.com/user-attachments/assets/8cc56091-f726-4263-a3ec-4d109c1150a5)
 
-A list of the mod's blocks and items [can be found here], however it's recommended to discover things for yourself! There are many secrets and easter eggs hidden throughout.
+A list of the mod's blocks [[can be found here|Blocks]], and its items [[can be found here|Items]], however it's recommended to discover things for yourself! There are many secrets and easter eggs hidden throughout.

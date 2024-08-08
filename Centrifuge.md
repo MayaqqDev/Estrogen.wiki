@@ -1,6 +1,6 @@
 <img alt="Visualization of a connected centrifuge" src="https://github.com/user-attachments/assets/ef48c260-9b1f-43b4-b909-9b40bb8c6db2" width="200" align="right">
 
-The centrifuge is used to transform [filtrated horse urine] into [liquid estrogen]. It is a vital part of any estrogen production line. It must be rotating at 256 revolutions per minute in order to function. As such, it will always use 2048 stress units while producing estrogen. However, even while liquid estrogen is not being produced, the centrifuge will still use stress units.
+The centrifuge is a vital part of any estrogen production line that is used to transform [filtrated horse urine] into [liquid estrogen]. It must be rotating at 256 revolutions per minute in order to function. As such, 2048 stress units will always be used while producing estrogen. However, even while liquid estrogen is not being produced, the centrifuge will still use varying amounts of stress units.
 
 > [!NOTE]
 > The required revolutions per minute is [configurable through the server]. This will affect the amount of stress units it will use when connected.

@@ -31,9 +31,9 @@ Now, move the filtrated horse urine into a tank.
 ![Using a smart fluid pipe to only pump filtrated horse urine out of the basin](https://github.com/user-attachments/assets/ae45edb0-074b-4800-bcb4-bd640e4ed121)
 
 # High Speed
-<img alt="Visualization of the Centrifuge's crafting recipe" src="https://github.com/user-attachments/assets/b46a7722-4b76-43b1-a7c1-2655d58fbd58" width="33%" align="right">
+Everything up to this point could be done without much effort. **However, this is where things get serious.** You'll need at least 2048 stress units available to continue. This could be done with [a windmill](https://create.fandom.com/wiki/Windmill), plenty of [water wheels](https://create.fandom.com/wiki/Water_Wheel), [a steam engine](https://create.fandom.com/wiki/Steam_Engine), etc. As such, we've moved our demonstration to a more fitting location.
 
-Everything up to this point could be done without much effort. **However, this is where things get serious.** You'll need at least 2048 stress units available to continue. This could be done with [a windmill](https://create.fandom.com/wiki/Windmill), plenty of [water wheels](https://create.fandom.com/wiki/Water_Wheel), [a steam engine](https://create.fandom.com/wiki/Steam_Engine), etc. As such, we've moved our demonstration to a more fitting location. You'll need this new crafting recipe in order to continue:
+<img alt="Visualization of the Centrifuge's crafting recipe" src="https://github.com/user-attachments/assets/b46a7722-4b76-43b1-a7c1-2655d58fbd58" width="33%" align="right">
 
 [[The centrifuge|Centrifuge]] **requires** a speed of 256 revolutions per minute! This is the maximum speed of vanilla Create. Due to this requirement, it will *always* use the 2048 stress units while active. Place it on top of a tank containing filtrated horse urine, then an empty tank on top of the centrifuge. If done right, you'll see the filtrated horse urine in the lower half, and a blue fluid in the upper half of the centrifuge. The upper tank will now slowly start to fill with [[liquid estrogen|Liquid Estrogen]]!
 

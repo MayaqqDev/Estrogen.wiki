@@ -1,3 +1,5 @@
+<img alt="Visualization of a dormant dream block" src="https://github.com/user-attachments/assets/652c879a-afef-4883-a96c-9863ddf076a0" width="200" align="right">
+
 The dormant dream block is the non-actived form of [[the dream block|Dream Block]]. It is slightly transparent and blocks all light. Unlike the dream block, it is completely solid and cannot be [[dashed|Dashing]] through.
 
 # Obtaining

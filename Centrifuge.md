@@ -1,9 +1,9 @@
 <img alt="Visualization of a connected centrifuge" src="https://github.com/user-attachments/assets/ef48c260-9b1f-43b4-b909-9b40bb8c6db2" width="200" align="right">
 
-The centrifuge is a vital part of any estrogen production line that is used to transform [[filtrated horse urine|Horse Urine]] into [[liquid estrogen|Liquid Estrogen]]. Connected through [a cogwheel](https://create.fandom.com/wiki/Cogwheel), it must be rotating at 256 revolutions per minute in order to function. As such, 2048 stress units will always be used while producing estrogen. However, even while liquid estrogen is not being produced, the centrifuge will still use varying amounts of stress units.
+The centrifuge is a vital part of any estrogen production line that is used to transform [[filtrated horse urine|Horse Urine]] into [[liquid estrogen|Liquid Estrogen]]. Connected through [a cogwheel](https://create.fandom.com/wiki/Cogwheel), it must be rotating at 256 rotations per minute in order to function. As such, 2048 stress units will always be used while producing estrogen. However, even while liquid estrogen is not being produced, the centrifuge will still use varying amounts of stress units.
 
 > [!NOTE]
-> The required revolutions per minute is [[configurable through the server|Configuration]]. This will affect the amount of stress units the centrifuge uses when connected.
+> The required rotations per minute is [[configurable through the server|Configuration]]. This will affect the amount of stress units the centrifuge uses when connected.
 
 # Crafting
 | Ingredients | Recipe |
@@ -17,7 +17,7 @@ When placed on top of [a fluid tank](https://create.fandom.com/wiki/Fluid_Tank) 
 
 Both the top and bottom of the centrifuge feature small fluid tanks to display the input and output fluid. Unlike conventional fluid tanks, these do not store any fluid, but rather only serve as a visual guide. To confirm that the centrifuge is set up correctly, the bottom tank should contain filtrated horse urine, while the top tank contains the newly produced liquid estrogen.
 
-The centrifuge will always use stress units while connected, varying by rotation speed. With the [engineer's goggles](https://create.fandom.com/wiki/Engineer%27s_Goggles) equipped, a warning will display upon looking at the centrifuge if it is not rotating at the correct speed. It must be spinning at exactly 256 revolutions per minute, by default, for liquid estrogen will be produced. It is not uncommon for players to slightly miss the required rotation speed, despite cogs breaking off when attempting to adjust speed ratios.
+The centrifuge will always use stress units while connected, varying by rotation speed. With the [engineer's goggles](https://create.fandom.com/wiki/Engineer%27s_Goggles) equipped, a warning will display upon looking at the centrifuge if it is not rotating at the correct speed. It must be spinning at exactly 256 rotations per minute, by default, for liquid estrogen will be produced. It is not uncommon for players to slightly miss the required rotation speed, despite cogs breaking off when attempting to adjust speed ratios.
 
 > [!TIP]
 > [A speedometer](https://create.fandom.com/wiki/Speedometer) may be useful while setting up the centrifuge!

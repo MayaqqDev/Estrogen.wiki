@@ -4,5 +4,5 @@ Currently, nothing! They will be given unique attributes and abilities in a futu
 ### Does [[Girl Power]] work on other mobs?
 Unfortunately, it does not. Due to the amount of effort that would be required to add chest features to every entity, it's beyond the scope of the project. The effect only works on yourself and other players.
 
-### Can you drink [[the horse urine|Horse Urine]]?
+### Can I drink [[the horse urine|Horse Urine]]?
 Yes.

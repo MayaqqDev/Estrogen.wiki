@@ -1,0 +1,34 @@
+<img alt="Visualization of a cookie jar with various states of cookies" src="https://github.com/user-attachments/assets/1510b638-8937-4ea5-a94f-a7b16d7e95de" width="200" align="right">
+
+The cookie jar is used to store up to 512 [cookies](https://minecraft.wiki/w/Cookie) or [[estrogen cookies]]. Cookie types cannot be mixed within a single cookie jar. It can be accessed by right-clicking with a cookie or empty hand, or through conventional inventory interaction methods such as [funnels](https://create.fandom.com/wiki/Andesite_Funnel) and [chutes](https://create.fandom.com/wiki/Chute).
+
+It features [unique sounds for placing, inserting cookies, breaking, and hitting](#Sounds) the block.
+
+# Crafting
+| Ingredients | Recipe |
+| ----------- | ------ |
+| [Glass Pane](https://minecraft.wiki/w/Glass_Pane) +<br/>[Zinc Nugget](https://create.fandom.com/wiki/Zinc_Nugget) | ![Visualization of the cookie jar's crafting recipe](https://github.com/user-attachments/assets/2ec36f0b-dcf7-4684-8c7a-a455b894a8ed) |
+
+# Texture
+The texture and model used by the cookie jar was made by [Naomi](https://naomieow.xyz). The amount of stored cookies are displayed through nine states which use the stored cookie item model. Its [blockstate](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/blockstates/cookie_jar.json), [block model](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/models/block/cookie_jar/cookie_jar.json), [item model](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/models/item/cookie_jar.json), and [textures](https://github.com/MayaqqDev/Estrogen/tree/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/textures/block/cookie_jar) are linked respectively.
+
+# Sounds
+The place, cookie insertion, failed cookie insertion, break, step, and hit sound effects were recorded and edited by [erora](https://erora.live). They are heavily-edited composites of sounds produced by dropping cookies into a large glass jar and Minecraft's glass sounds.
+
+The cookie insertion sound effect pitch varies depending on how full the cookie jar is. It ranges from 75% completely empty to 125%  completely full.
+
+| Sound | Subtitles | Source | Description | Resource location | Translation key | Volume | Pitch | Attenuation distance |
+| ----- | --------- | ------ | ----------- | ----------------- | --------------- | ------ | ----- | -------------------- |
+| [1](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/cookie_jar/break/break1.ogg) [2](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/cookie_jar/break/break2.ogg) [3](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/cookie_jar/break/break3.ogg) | None | Blocks | Once the block has broken | `estrogen.jar_break` | None | 1.0  | 1.0 | 16 |
+| [1](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/cookie_jar/place/place1.ogg) [2](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/cookie_jar/place/place2.ogg) [3](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/cookie_jar/place/place3.ogg) | None | Blocks | When the block is placed | `estrogen.jar_place` | None | 1.0  | 1.0 | 16 |
+| [1](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/cookie_jar/step/step1.ogg) [2](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/cookie_jar/step/step2.ogg) [3](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/cookie_jar/step/step3.ogg) | None | Blocks | While the block is in the process of being broken | `estrogen.jar_step` | None | 1.0  | 1.0 | 16 |
+| [1](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/cookie_jar/step/step1.ogg) [2](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/cookie_jar/step/step2.ogg) [3](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/cookie_jar/step/step3.ogg) | None | [Entity-Dependent](https://minecraft.wiki/w/Sound#Entity-dependent_categories) | Walking on the block | `estrogen.jar_step` | None | 1.0  | 1.0 | 16 |
+| [1](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/cookie_jar/full/full1.ogg) [2](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/cookie_jar/full/full2.ogg) [3](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/cookie_jar/full/full3.ogg) | None | Blocks | Unsuccessfully inserting item | `estrogen.jar_full` | None | 1.0  | 1.0 | 16 |
+| [1](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/cookie_jar/insert/insert1.ogg) [2](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/cookie_jar/insert/insert2.ogg) [3](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/cookie_jar/insert/insert3.ogg) | None | Blocks | Inserting cookies | `estrogen.jar_step` | None | 1.0  | 0.75 - 1.25 | 16 |
+
+# History
+| Version | Changes |
+| ------- | ------- |
+| 4.3.0 (unreleased) | New sound effects recorded by erora. |
+| 4.2.7   | Created recipe to craft the cookie jar. |
+| 4.2.0   | Added to the mod. |

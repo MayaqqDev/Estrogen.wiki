@@ -35,14 +35,14 @@ Everything up to this point could be done without much effort. **However, this i
 
 <img alt="Visualization of the Centrifuge's crafting recipe" src="https://github.com/user-attachments/assets/b46a7722-4b76-43b1-a7c1-2655d58fbd58" width="33%" align="right">
 
-[[The centrifuge|Centrifuge]] **requires** a speed of 256 revolutions per minute! This is the maximum speed of vanilla Create. Due to this requirement, it will *always* use the 2048 stress units while active. Place it on top of a tank containing filtrated horse urine, then an empty tank on top of the centrifuge. If done right, you'll see the filtrated horse urine in the lower half, and a blue fluid in the upper half of the centrifuge. The upper tank will now slowly start to fill with [[liquid estrogen|Liquid Estrogen]]!
+[[The centrifuge|Centrifuge]] **requires** a speed of 256 rotations per minute! This is the maximum speed of vanilla Create. Due to this requirement, it will *always* use the 2048 stress units while active. Place it on top of a tank containing filtrated horse urine, then an empty tank on top of the centrifuge. If done right, you'll see the filtrated horse urine in the lower half, and a blue fluid in the upper half of the centrifuge. The upper tank will now slowly start to fill with [[liquid estrogen|Liquid Estrogen]]!
 
 ![Using a centrifuge to convert filtrated horse urine into liquid estrogen, then chaining two together](https://github.com/user-attachments/assets/04c44de2-ee8f-44c0-8496-dd4395c2891f)
 
 As seen above, centrifuges can be chained together to increase the production speed of your estrogen.
 
 > [!WARNING]
-> Mod packs or servers can modify the required revolutions per minute! This may affect how many stress units used by the centrifuge. Check with the developers if you suspect that this value has been changed.
+> Mod packs or servers can modify the required rotations per minute! This may affect how many stress units used by the centrifuge. Check with the developers if you suspect that this value has been changed.
 
 > [!TIP]
 > Not working? Use [a speedometer](https://create.fandom.com/wiki/Speedometer) to ensure the centrifuge is spinning at the required speed.

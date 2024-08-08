@@ -6,11 +6,13 @@
   - [[Cookie Jar]]
   - [[Estrogen Pill Box]]
   - [[Dream Block]]
+  - [[Dormant Dream Block]]
 * Items
   - [[Estrogen Pill]]
   - [[Crystal Estrogen Pill]]
   - [[Estrogen Chip Cookie]]
   - [[Estrogen Patch]]
+  - [[Bottle of Dreams]]
   - [[Balls]]
 * Fluids
   - [[Horse Urine]]

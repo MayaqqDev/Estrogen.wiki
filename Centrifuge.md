@@ -8,7 +8,7 @@ The centrifuge is a vital part of any estrogen production line that is used to t
 # Crafting
 | Ingredients | Recipe |
 | ----------- | ------ |
-| [Copper Sheet](https://create.fandom.com/wiki/Sheets) +<br>[Fluid Tank](https://create.fandom.com/wiki/Fluid_Tank) +<br>[Mechanical Pump](https://create.fandom.com/wiki/Mechanical_Pump) +<br>[Precision Mechanism](https://create.fandom.com/wiki/Precision_Mechanism) | ![Visualization of the Centrifuge's crafting recipe](https://github.com/user-attachments/assets/b46a7722-4b76-43b1-a7c1-2655d58fbd58) |
+| [Copper Sheet](https://create.fandom.com/wiki/Sheets) +<br>[Fluid Tank](https://create.fandom.com/wiki/Fluid_Tank) +<br>[Mechanical Pump](https://create.fandom.com/wiki/Mechanical_Pump) +<br>[Precision Mechanism](https://create.fandom.com/wiki/Precision_Mechanism) | ![Visualization of the centrifuge's crafting recipe](https://github.com/user-attachments/assets/b46a7722-4b76-43b1-a7c1-2655d58fbd58) |
 
 # Usage
 <img src="https://github.com/user-attachments/assets/e206c4c7-b1d6-4115-9394-3e9c6eb6b9c9" width="33%" align="right">

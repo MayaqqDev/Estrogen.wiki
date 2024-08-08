@@ -22,6 +22,7 @@
   - [[Girl Power]]
   - [[Dashing]]
 * [[Soundtrack]]
+* [[Configuration]]
 * [[Developers]]
   - [[Compatiblity and Custom Data]]
   - [[Contributing]]

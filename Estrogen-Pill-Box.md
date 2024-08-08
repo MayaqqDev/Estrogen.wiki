@@ -25,6 +25,6 @@ The place, break, step, and hit sound effects were recorded and edited by [erora
 # History
 | Version | Changes |
 | ------- | ------- |
-| 4.3.0 (dev) | New sound effects recorded by erora. |
+| 4.3.0 (unreleased) | New sound effects recorded by erora. |
 | 4.2.1   | Can now be rotated in all directions.<br/>Fixed incorrect texture order. |
 | 4.2.0   | Added to the mod. |

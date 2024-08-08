@@ -10,7 +10,7 @@ There is no functional use outside of decoration and inventory management. It fe
 | [[Estrogen Pill]] | ![Visualization of the estrogen pill box's crafting recipe](https://github.com/user-attachments/assets/a8b678ed-6e0d-4c4c-8ca5-382ab98bddde) |
 
 # Texture
-The texture used by the estrogen pill box was made by [Falkory](https://ko-fi.com/falkory). It is inspired by pill boxes seen in the real-world.
+The texture used by the estrogen pill box was made by [Falkory](https://ko-fi.com/falkory). It is inspired by pill boxes seen in the real-world. Its individual faces can be found in the repository [here](https://github.com/MayaqqDev/Estrogen/tree/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/textures/block/estrogen_pill_block).
 
 # Sounds
 The place, break, step, and hit sound effects were recorded and edited by [erora](https://erora.live). They are heavily-edited composites of sounds produced by pill bottles and cotton swab boxes.

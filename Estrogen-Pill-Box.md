@@ -1,8 +1,8 @@
 <img alt="Visualization of an estrogen pill box" src="https://github.com/user-attachments/assets/ad7345c3-1386-4fc9-adc6-85f4248f8275" width="200" align="right">
 
-The estrogen pill box is a decoration block that also can function as dense storage. It can be uncrafted back into nine [[estrogen pills|Estrogen Pill]]. It features unique sounds for placing, breaking, and hitting the block.
+The estrogen pill box is a decoration block that also can function as dense storage. It can be uncrafted back into nine [[estrogen pills|Estrogen Pill]]. The rotation upon placing the block is based on the player's facing direction. Currently, no variant exists for [[crystal estrogen pills|Crystal Estrogen Pill]].
 
-The block currently does not have any functional use.
+The block currently does not have any functional use outside of decoration. It features [unique sounds for placing, breaking, and hitting](#Sounds) the block.
 
 # Crafting
 | Ingredients | Recipe |

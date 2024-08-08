@@ -14,7 +14,7 @@ Alternatively, [a deployer](https://create.fandom.com/wiki/Deployer) can also be
 > [!IMPORTANT]
 > When using this method, **make sure to set a filter on the deployer** so the right items are extracted!
 
-# Cleanup Crew
+# Urine Filter
 Once you've extracted a decent amount of horse urine, use [an item drain](https://create.fandom.com/wiki/Item_Drain) to separate the urine from its bottle. This should then be moved manually using a bucket or piped using [a mechanical pump](https://create.fandom.com/wiki/Mechanical_Pump) into [a fluid tank](https://create.fandom.com/wiki/Fluid_Tank).
 
 ![Emptying horse urine bottles through an item drain](https://github.com/user-attachments/assets/64570ffc-ebc6-4b17-88f5-4996f32b5d07)

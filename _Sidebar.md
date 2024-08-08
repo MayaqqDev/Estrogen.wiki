@@ -8,9 +8,9 @@
   - [[Dream Block]]
 * Items
   - [[Estrogen Pill]]
+  - [[Crystal Estrogen Pill]]
   - [[Estrogen Chip Cookie]]
   - [[Estrogen Patch]]
-  - [[Crystal Estrogen Pill]]
   - [[Balls]]
 * Fluids
   - [[Horse Urine]]

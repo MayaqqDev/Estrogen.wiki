@@ -26,4 +26,4 @@
 * [[Developers]]
   - [[Compatiblity and Custom Data]]
   - [[Contributing]]
-* [[Disclaimers]]
+* [[Credits]]

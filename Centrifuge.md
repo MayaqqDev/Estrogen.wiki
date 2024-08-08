@@ -17,7 +17,7 @@ When placed on top of [a fluid tank](https://create.fandom.com/wiki/Fluid_Tank) 
 
 Both the top and bottom of the centrifuge feature small fluid tanks to display the input and output fluid. Unlike conventional fluid tanks, these do not store any fluid, but rather only serve as a visual guide. To confirm that the centrifuge is set up correctly, the bottom tank should contain filtrated horse urine, while the top tank contains the newly produced liquid estrogen.
 
-With the [engineer's goggles](https://create.fandom.com/wiki/Engineer%27s_Goggles) equipped, a warning will display upon looking at the centrifuge if it is not rotating at the correct speed. It must be spinning at exactly 256 revolutions per minute, by default, for liquid estrogen will be produced. It is not uncommon for players to slightly miss the required rotation speed, despite cogs breaking off when attempting to adjust speed ratios.
+The centrifuge will always use stress units while connected, varying with rotation speed. With the [engineer's goggles](https://create.fandom.com/wiki/Engineer%27s_Goggles) equipped, a warning will display upon looking at the centrifuge if it is not rotating at the correct speed. It must be spinning at exactly 256 revolutions per minute, by default, for liquid estrogen will be produced. It is not uncommon for players to slightly miss the required rotation speed, despite cogs breaking off when attempting to adjust speed ratios.
 
 > [!TIP]
 > [A speedometer](https://create.fandom.com/wiki/Speedometer) may be very useful while setting up the centrifuge!

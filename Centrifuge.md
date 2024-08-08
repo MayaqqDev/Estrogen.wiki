@@ -1,9 +1,9 @@
 <img alt="Visualization of a connected centrifuge" src="https://github.com/user-attachments/assets/ef48c260-9b1f-43b4-b909-9b40bb8c6db2" width="200" align="right">
 
-The centrifuge is a vital part of any estrogen production line that is used to transform [filtrated horse urine] into [liquid estrogen]. It must be rotating at 256 revolutions per minute in order to function. As such, 2048 stress units will always be used while producing estrogen. However, even while liquid estrogen is not being produced, the centrifuge will still use varying amounts of stress units.
+The centrifuge is a vital part of any estrogen production line that is used to transform [[filtrated horse urine|Horse Urine]] into [[liquid estrogen|Liquid Estrogen]]. It must be rotating at 256 revolutions per minute in order to function. As such, 2048 stress units will always be used while producing estrogen. However, even while liquid estrogen is not being produced, the centrifuge will still use varying amounts of stress units.
 
 > [!NOTE]
-> The required revolutions per minute is [configurable through the server]. This will affect the amount of stress units it will use when connected.
+> The required revolutions per minute is [[configurable through the server|Configuration]]. This will affect the amount of stress units it will use when connected.
 
 # Crafting
 | Ingredients | Recipe |
@@ -13,7 +13,7 @@ The centrifuge is a vital part of any estrogen production line that is used to t
 # Usage
 <img src="https://github.com/user-attachments/assets/e206c4c7-b1d6-4115-9394-3e9c6eb6b9c9" width="33%" align="right">
 
-When placed on top of [a fluid tank](https://create.fandom.com/wiki/Fluid_Tank) containing [filtrated horse urine], beneath an empty fluid tank, and rotating at the correct speed, the centrifuge will start to transform the filtrated horse urine into [liquid estrogen]. This works on a ratio of 1:1, meaning for every millibucket of filtrated horse urine, it will produce the same amount of liquid estrogen. It can be chained with neighboring centrifuges, allowing for multiple to be connected and active in a small space. Chained centrifuges will still use 2048 stress units each.
+When placed on top of [a fluid tank](https://create.fandom.com/wiki/Fluid_Tank) containing [[filtrated horse urine|Horse Urine]], beneath an empty fluid tank, and rotating at the correct speed, the centrifuge will start to transform the filtrated horse urine into [[liquid estrogen|Liquid Estrogen]]. This works on a ratio of 1:1, meaning for every millibucket of filtrated horse urine, it will produce the same amount of liquid estrogen. It can be chained with neighboring centrifuges, allowing for multiple to be connected and active in a small space. Chained centrifuges will still use 2048 stress units each.
 
 Both the top and bottom of the centrifuge feature small fluid tanks to display the input and output fluid. To visually confirm that the centrifuge is set up correctly, the bottom tank should contain filtrated horse urine, while the top tank contains the newly produced liquid estrogen.
 

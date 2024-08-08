@@ -1,6 +1,6 @@
 <img alt="Visualization of a cookie jar with various states of cookies" src="https://github.com/user-attachments/assets/1510b638-8937-4ea5-a94f-a7b16d7e95de" width="200" align="right">
 
-The cookie jar is used to store up to 512 [cookies](https://minecraft.wiki/w/Cookie) or [[estrogen cookies]]. Cookie types cannot be mixed within a single cookie jar. It can be accessed by right-clicking with a cookie or empty hand, or through conventional inventory interaction methods such as [funnels](https://create.fandom.com/wiki/Andesite_Funnel) and [chutes](https://create.fandom.com/wiki/Chute).
+The cookie jar is used to store up to 512 [cookies](https://minecraft.wiki/w/Cookie) or [[estrogen cookies]]. Cookie types cannot be mixed within a single cookie jar. It can be accessed by right-clicking with a cookie or empty hand, or through conventional inventory interaction methods such as [funnels](https://create.fandom.com/wiki/Andesite_Funnel) and [chutes](https://create.fandom.com/wiki/Chute). When broken, all stored cookies will be dropped.
 
 It features [unique sounds for placing, inserting cookies, breaking, and hitting](#Sounds) the block.
 
@@ -29,6 +29,6 @@ The cookie insertion sound effect pitch varies depending on how full the cookie 
 # History
 | Version | Changes |
 | ------- | ------- |
-| 4.3.0 (unreleased) | New sound effects recorded by erora.<br/>Fixed item inventory desync |
+| 4.3.0 (unreleased) | New sound effects recorded by erora.<br/>Fixed item inventory desync. |
 | 4.2.7   | Created recipe to craft the cookie jar. |
 | 4.2.0   | Added to the mod. |

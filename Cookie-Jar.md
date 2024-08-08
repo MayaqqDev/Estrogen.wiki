@@ -2,7 +2,7 @@
 
 The cookie jar is used to store up to 512 [cookies](https://minecraft.wiki/w/Cookie) or [[estrogen cookies]]. Cookie types cannot be mixed within a single cookie jar. It can be accessed by right-clicking with a cookie or empty hand, or through conventional inventory interaction methods such as [funnels](https://create.fandom.com/wiki/Andesite_Funnel) and [chutes](https://create.fandom.com/wiki/Chute). When broken, all stored cookies will be dropped.
 
-It features [unique sounds for placing, inserting cookies, breaking, and hitting](#Sounds) the block. This block was primarily programmed and contributed by [Naomi](https://naomieow.xyz), with major bug fixes from [TheRobbie73](https://github.com/TheRobbie73).
+It features [unique sounds for placing, inserting cookies, breaking, and hitting](#Sounds) the block. This block was primarily programmed and contributed by [Naomi](https://naomieow.xyz), with major bug fixes and contributions by [TheRobbie73](https://github.com/TheRobbie73).
 
 # Crafting
 | Ingredients | Recipe |

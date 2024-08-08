@@ -20,7 +20,7 @@ Both the top and bottom of the centrifuge feature small fluid tanks to display t
 With the [engineer's goggles](https://create.fandom.com/wiki/Engineer%27s_Goggles) equipped, a warning will display upon looking at the centrifuge if it is not rotating at the correct speed. It must be spinning at exactly 256 revolutions per minute, by default, for liquid estrogen will be produced. It is not uncommon for players to slightly miss the required rotation speed, despite cogs breaking off when attempting to adjust speed ratios.
 
 > [!TIP]
-> [A speedometer](https://create.fandom.com/wiki/Speedometer) may be very useful while setting up the centrifuge!  
+> [A speedometer](https://create.fandom.com/wiki/Speedometer) may be very useful while setting up the centrifuge!
 
 # History
 | Version | Changes |

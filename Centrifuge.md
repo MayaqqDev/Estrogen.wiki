@@ -3,7 +3,7 @@
 The centrifuge is a vital part of any estrogen production line that is used to transform [[filtrated horse urine|Horse Urine]] into [[liquid estrogen|Liquid Estrogen]]. Connected through [a cogwheel](https://create.fandom.com/wiki/Cogwheel), it must be rotating at 256 rotations per minute in order to function, always using 2048 stress units while producing estrogen. However, even while liquid estrogen is not being produced, the centrifuge will still use varying amounts of stress units.
 
 > [!NOTE]
-> The required rotations per minute is [[configurable through the server|Configuration]]. This will affect the amount of stress units the centrifuge uses when connected.
+> The required rotations per minute is [[configurable by the server|Configuration]]. This will affect the amount of stress units the centrifuge uses when connected.
 
 # Crafting
 | Ingredients | Recipe |

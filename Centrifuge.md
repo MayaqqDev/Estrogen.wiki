@@ -5,7 +5,8 @@ The centrifuge is a vital part of any estrogen production line that is used to t
 > [!NOTE]
 > The required rotations per minute is [[configurable by the server|Configuration]]. This will affect the amount of stress units the centrifuge uses while connected.
 
-# Crafting
+# Obtaining
+### Crafting
 | Ingredients | Recipe |
 | ----------- | ------ |
 | [Copper Sheet](https://create.fandom.com/wiki/Sheets) +<br>[Fluid Tank](https://create.fandom.com/wiki/Fluid_Tank) +<br>[Mechanical Pump](https://create.fandom.com/wiki/Mechanical_Pump) +<br>[Precision Mechanism](https://create.fandom.com/wiki/Precision_Mechanism) | ![Visualization of the centrifuge's crafting recipe](https://github.com/user-attachments/assets/b46a7722-4b76-43b1-a7c1-2655d58fbd58) |

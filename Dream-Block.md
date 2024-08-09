@@ -9,3 +9,6 @@ Dream blocks cannot be crafted. Instead, they must be converted from [[dormant d
 | Ingredients | Recipe |
 | ----------- | ------ |
 | [[Dormant Dream Block]] | While powered, at night, random tick |
+
+# Sounds
+All sound effects used for the dream block have been taken from [Celeste].

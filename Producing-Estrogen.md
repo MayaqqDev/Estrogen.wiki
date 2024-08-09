@@ -19,7 +19,7 @@ Once you've extracted a decent amount of horse urine, use [an item drain](https:
 
 ![Emptying horse urine bottles through an item drain](https://github.com/user-attachments/assets/64570ffc-ebc6-4b17-88f5-4996f32b5d07)
 
-From here, you'll need to set up [a basin](https://create.fandom.com/wiki/Basin) with [a mechanical mixer](https://create.fandom.com/wiki/Mechanical_Mixer). Dump or pump the horse urine into the basin, along with [a list filter](https://create.fandom.com/wiki/Filter). When mixed, this will produce a filthy [[used list filter|Used List Filter]] and [[filtrated horse urine|Horse Urine]]. To clean the used list filter, place it on [a depot](https://create.fandom.com/wiki/Depot) under [a spout](https://create.fandom.com/wiki/Spout) filled with water.
+From here, you'll need to set up [a basin](https://create.fandom.com/wiki/Basin) with [a mechanical mixer](https://create.fandom.com/wiki/Mechanical_Mixer). Dump or pump the horse urine into the basin, along with [a list filter](https://create.fandom.com/wiki/Filter). When mixed, this will produce a filthy [[used list filter|Used List Filter]] and [[filtrated horse urine|Filtrated Horse Urine]]. To clean the used list filter, place it on [a depot](https://create.fandom.com/wiki/Depot) under [a spout](https://create.fandom.com/wiki/Spout) filled with water.
 
 ![Filtering horse urine with a basin and mechanical mixer, then washing the used list filter under a water spout](https://github.com/user-attachments/assets/41d4c2a7-13c4-4634-81da-6e90b9bdb0bd)
 

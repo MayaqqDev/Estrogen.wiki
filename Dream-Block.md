@@ -1,6 +1,6 @@
 <img alt="Visualization of dream blocks in various states" src="https://github.com/user-attachments/assets/1e938d06-55dc-407d-82dd-599ca4862f81" width="200" align="right">
 
-The dream block is inspired by [the Celeste feature of the same name](https://celeste.ink/wiki/Dream_Blocks). When [[dashed into|Dashing]], the player will travel through connected blocks at a rapid pace. Otherwise, dream blocks are completely solid to players and entities. They cannot be destroyed in their placed form, instead requiring [[an empty bottle to move dream blocks|Bottle of Dreams]]. Upon exiting the dream block, the player's dashes will be replenished.
+The dream block is inspired by [the Celeste feature of the same name](https://celeste.ink/wiki/Dream_Blocks). When [[dashed into|Dashing]], the player will travel through connected blocks at a rapid pace. Otherwise, dream blocks are completely solid to players and entities. They cannot be destroyed in their placed form, instead requiring [[an empty bottle to move dream blocks|Bottle of Dreams]]. Upon exiting the dream block, the player's dashes are replenished.
 
 It features [unique sounds for placing, entering, exiting, and dashing through](#Sounds). The procedural texture generation code was contributed by [Serenity](https://github.com/serenyadev).
 

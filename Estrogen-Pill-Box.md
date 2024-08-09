@@ -4,7 +4,8 @@ The estrogen pill box is a decoration block that also can function as dense stor
 
 There is no functional use outside of decoration and inventory management. It features [unique sounds for placing, breaking, and hitting](#Sounds) the block.
 
-# Crafting
+# Obtaining
+### Crafting
 | Ingredients | Recipe |
 | ----------- | ------ |
 | [[Estrogen Pill]] | ![Visualization of the estrogen pill box's crafting recipe](https://github.com/user-attachments/assets/a8b678ed-6e0d-4c4c-8ca5-382ab98bddde) |
@@ -15,6 +16,7 @@ The texture used by the estrogen pill box was made by [Falkory](https://ko-fi.co
 # Sounds
 The place, break, step, and hit sound effects were recorded and edited by [erora](https://erora.live). They are heavily-edited composites of sounds produced by pill bottles and cotton swab boxes.
 
+### Generic
 | Sound | Subtitles | Source | Description | Resource location | Translation key | Volume | Pitch | Attenuation distance |
 | ----- | --------- | ------ | ----------- | ----------------- | --------------- | ------ | ----- | -------------------- |
 | [1](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/pill_box/break/break1.ogg) [2](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/pill_box/break/break2.ogg) [3](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/pill_box/break/break3.ogg) | None | Blocks | Once the block has broken | `estrogen.pill_box_break` | None | 1.0  | 1.0 | 16 |

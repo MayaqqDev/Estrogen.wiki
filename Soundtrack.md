@@ -1,4 +1,4 @@
-This mod features a complete soundtrack, including a jukebox disc and ambient music, in the style of [Lena Raine's](https://lena.fyi/) *[Celeste](https://www.celestegame.com)*, and both her and *[C418's](https://c418.org)* contributions to *[Minecraft](https://www.minecraft.net)*. It was composed and produced by *[erora](https://erora.live)* in early 2024, and distributed [to many streaming services](https://album.link/s/1mI32oeZ5AVsyVAftq2crM).
+This mod features a complete soundtrack, including a jukebox disc and ambient music, in the style of [Lena Raine's](https://lena.fyi/) *[Celeste](https://www.celestegame.com)*, and both her and *[C418's](https://c418.org)* contributions to *[Minecraft](https://www.minecraft.net)*. It was composed and produced by [erora](https://erora.live) in early 2024, and distributed [to many streaming services](https://album.link/s/1mI32oeZ5AVsyVAftq2crM).
 
 ### Music Disc
 The music disc can be heard by shoving [[an estrogen cookie|Estrogen Cookie]] into a jukebox. Somehow, rather than destroying the jukebox, this plays a magical tune! It features multiple parts, starting with a serine soundscape, which leads into a funky tune.

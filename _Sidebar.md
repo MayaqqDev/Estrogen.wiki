@@ -16,6 +16,7 @@
   - [[Balls]]
 * Fluids
   - [[Horse Urine]]
+  - [[Filtrated Horse Urine]]
   - [[Molten Amethyst]]
   - [[Molten Slime]]
   - [[Liquid Estrogen]]

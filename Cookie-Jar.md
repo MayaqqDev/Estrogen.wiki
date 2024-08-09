@@ -4,7 +4,8 @@ The cookie jar is used to store up to 512 [cookies](https://minecraft.wiki/w/Coo
 
 It features [unique sounds for placing, inserting cookies, breaking, and hitting](#Sounds). This block was primarily programmed and contributed by [Naomi](https://naomieow.xyz), with major bug fixes and contributions by [TheRobbie73](https://github.com/TheRobbie73).
 
-# Crafting
+# Obtaining
+### Crafting
 | Ingredients | Recipe |
 | ----------- | ------ |
 | [Glass Pane](https://minecraft.wiki/w/Glass_Pane) +<br/>[Zinc Nugget](https://create.fandom.com/wiki/Zinc_Nugget) | ![Visualization of the cookie jar's crafting recipe](https://github.com/user-attachments/assets/2ec36f0b-dcf7-4684-8c7a-a455b894a8ed) |

@@ -10,8 +10,6 @@ It features [unique sounds for placing, inserting cookies, breaking, and hitting
 | ----------- | ------ |
 | [Glass Pane](https://minecraft.wiki/w/Glass_Pane) +<br/>[Zinc Nugget](https://create.fandom.com/wiki/Zinc_Nugget) | ![Visualization of the cookie jar's crafting recipe](https://github.com/user-attachments/assets/2ec36f0b-dcf7-4684-8c7a-a455b894a8ed) |
 
-# Usage
-
 # Texture
 The amount of stored cookies are displayed through nine states which use the stored cookie item model. Its [blockstate](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/blockstates/cookie_jar.json), [block model](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/models/block/cookie_jar/cookie_jar.json), [item model](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/models/item/cookie_jar.json), and [textures](https://github.com/MayaqqDev/Estrogen/tree/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/textures/block/cookie_jar) are linked respectively.
 

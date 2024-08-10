@@ -1,6 +1,6 @@
 <img alt="Visualization of the estrogen pill" src="https://github.com/user-attachments/assets/838e7f0a-cd54-41f4-a8fd-99e86b1a1a75" width="200" align="right">
 
-The estrogen pill gives the player [[Girl Power]] for five minutes upon consumption. It can be eaten even with a full hunger bar. It does not provide any hunger or saturation benefit. It is stackable to 16.
+The estrogen pill gives the player [[Girl Power]] for five minutes upon consumption. It can be eaten even with a full hunger bar, and does not provide any hunger or saturation benefit. Estrogen pills are stackable up to 16.
 
 It is considered a snack, meaning that the player eats it faster than conventional foods. The [[estrogen pill box|Estrogen Pill Box]] can be used to compact nine estrogen pills into one block.
 

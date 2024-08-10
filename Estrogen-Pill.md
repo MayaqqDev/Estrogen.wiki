@@ -2,7 +2,7 @@
 
 The estrogen pill gives the player [[Girl Power]] for five minutes upon consumption. It can be eaten even with a full hunger bar. It does not provide any hunger or saturation benefit.
 
-It is considered a snack, meaning that the player eats it faster than conventional foods.
+It is considered a snack, meaning that the player eats it faster than conventional foods. The [[estrogen pill box|Estrogen Pill Box]] can be used to compact nine estrogen pills into one block.
 
 # Obtaining
 ### Spouting
@@ -13,6 +13,7 @@ It is considered a snack, meaning that the player eats it faster than convention
 # History
 | Version | Changes |
 | ------- | ------- |
+| 4.2.0   | Updated texture.<br/>Added the "Pill up, gals!" advancement upon obtaining an estrogen pill.<br/>Added the "I am the one who knocks" advancement upon giving an estrogen pill to another player. |
 | 1.0.0   | Released with the mod. |
 
 # Trivia

@@ -2,6 +2,8 @@
 
 The estrogen pill gives the player [[Girl Power]] for five minutes upon consumption. It can be eaten even with a full hunger bar. It does not provide any hunger or saturation benefit.
 
+It is considered a snack, meaning that the player eats it faster than conventional foods.
+
 # Obtaining
 ### Spouting
 | Ingredients | Recipe |

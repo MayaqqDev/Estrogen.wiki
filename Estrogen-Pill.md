@@ -1,6 +1,6 @@
 <img alt="Visualization of the estrogen pill" src="https://github.com/user-attachments/assets/838e7f0a-cd54-41f4-a8fd-99e86b1a1a75" width="200" align="right">
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce eget ante justo. Fusce sem sapien, dignissim at consequat quis, pulvinar at diam. Donec cursus ipsum vel ex pellentesque lacinia. Cras ut metus euismod magna laoreet gravida quis nec odio. In hac habitasse platea dictumst. Sed et magna ac tortor aliquet fringilla.
+The estrogen pill gives the player [[Girl Power]] for five minutes upon consumption. It can be eaten even with a full hunger bar. It does not provide any hunger or saturation benefit.
 
 # Obtaining
 ### Spouting
@@ -12,3 +12,6 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce eget ante justo. 
 | Version | Changes |
 | ------- | ------- |
 | 1.0.0   | Released with the mod. |
+
+# Trivia
+The texture used for the estrogen pill in every version of the mod is based on [real-world estradiol pills manufactured by Barr Labratories](https://www.drugs.com/imprints/b-887-2-1098.html).

@@ -17,4 +17,6 @@ It is considered a snack, meaning that the player eats it faster than convention
 | 1.0.0   | Released with the mod. |
 
 # Trivia
+The estrogen pill is often used to represent and market Create: Estrogen, with its mod icon (made by [Verbena](https://twitter.com/VerbenaIDK)) prominently featuring the item.
+
 The texture used for the estrogen pill in every version of the mod is based on [real-world estradiol pills manufactured by Barr Labratories](https://www.drugs.com/imprints/b-887-2-1098.html).

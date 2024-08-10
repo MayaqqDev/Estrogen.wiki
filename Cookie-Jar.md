@@ -33,6 +33,12 @@ The cookie insertion sound effect pitch varies depending on how full the cookie 
 | [1](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/cookie_jar/full/full1.ogg) [2](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/cookie_jar/full/full2.ogg) [3](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/cookie_jar/full/full3.ogg) | None | Blocks | Unsuccessfully inserting item | `estrogen.jar_full` | None | 1.0 | 1.0 | 16 |
 | [1](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/cookie_jar/insert/insert1.ogg) [2](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/cookie_jar/insert/insert2.ogg) [3](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/sounds/cookie_jar/insert/insert3.ogg) | None | Blocks | Inserting cookies | `estrogen.jar_step` | None | 1.0 | 0.75 - 1.25 | 16 |
 
+# Advancements
+| Icon | Advancement | In-game description | Actual requirements |
+| ---- | ----------- | ------------------- | ------------------- |
+| ![Representation of the advancement in-game](https://github.com/user-attachments/assets/2057ff4e-02fd-48ae-b4a5-0361c884a628) | Accept & Continue | This mod requires cookies to work properly. Please inset the into the jar | Insert a cookie or [[estrogen cookie\|Estrogen Cookie]] into the jar. |
+
+
 # History
 | Version | Changes |
 | ------- | ------- |

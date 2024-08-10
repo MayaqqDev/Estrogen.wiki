@@ -1,6 +1,6 @@
 <img alt="Visualization of the estrogen pill" src="https://github.com/user-attachments/assets/838e7f0a-cd54-41f4-a8fd-99e86b1a1a75" width="200" align="right">
 
-The estrogen pill gives the player [[Girl Power]] for five minutes upon consumption. It can be eaten even with a full hunger bar, and does not provide any hunger or saturation benefit. Estrogen pills are stackable up to 16. There are two advancements that involve the estrogen pill.
+The estrogen pill gives the player [[Girl Power]] for five minutes upon consumption. It can be eaten even with a full hunger bar, and does not provide any hunger or saturation benefit. Estrogen pills are stackable up to 16. There are [two new advancements](#Advancements) that involve the estrogen pill in some way.
 
 It is considered a snack, meaning that the player eats it faster than conventional foods. The [[estrogen pill box|Estrogen Pill Box]] can be used to compact nine estrogen pills into one block.
 
@@ -12,6 +12,13 @@ It is considered a snack, meaning that the player eats it faster than convention
 
 # Texture
 The texture used by the estrogen pill box was made by [Falkory](https://ko-fi.com/falkory). Its texture can be found in the repository [here](https://github.com/MayaqqDev/Estrogen/tree/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/textures/item/estrogen_pill.png).
+
+# Advancements
+| Icon | Advancement | In-game description | Actual requirements |
+| ---- | ----------- | ------------------- | ------------------- |
+| ![Representation of the advancement in-game](https://github.com/user-attachments/assets/335207f8-3f64-485f-a3b8-bc236f19809f) | Pill up, gals! | Craft the elusive Estrogen Pill. | Have an estrogen pill in the inventory. |
+| ![Representation of the advancement in-game](https://github.com/user-attachments/assets/cdb626b6-8c7f-4aa1-a9f8-6795fa65f9ce) | Estrogen Dealer | I am the one who knocks | Drop an estrogen pill or crystal estrogen pill. A player must then pick up this estrogen pill. |
+
 
 # History
 | Version | Changes |

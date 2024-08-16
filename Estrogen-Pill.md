@@ -11,7 +11,7 @@ It is considered a snack, meaning that the player eats it faster than convention
 | [Cookie](https://minecraft.wiki/w/Cookie) +<br/>[[Liquid Estrogen]] | ![Visualization of the estrogen pill's spout recipe](https://github.com/user-attachments/assets/a335a7aa-0c65-4cfa-8891-5082ff491f60) |
 
 # Texture
-The texture used by the estrogen pill box was made by [Falkory](https://ko-fi.com/falkory). Its texture can be found in the repository [here](https://github.com/MayaqqDev/Estrogen/tree/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/textures/item/estrogen_pill.png).
+The texture used by the estrogen pill was made by [Falkory](https://ko-fi.com/falkory). Its texture can be found in the repository [here](https://github.com/MayaqqDev/Estrogen/tree/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/textures/item/estrogen_pill.png).
 
 # Advancements
 | Icon | Advancement | In-game description | Actual requirements |

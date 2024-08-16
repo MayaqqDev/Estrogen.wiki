@@ -1,6 +1,6 @@
 <img alt="Visualization of a cookie jar with various states of cookies" src="https://github.com/user-attachments/assets/1510b638-8937-4ea5-a94f-a7b16d7e95de" width="200" align="right">
 
-The cookie jar is used to store up to 512 [cookies](https://minecraft.wiki/w/Cookie) or [[estrogen cookies]]. Cookie types cannot be mixed within a single cookie jar. It can be accessed by right-clicking with a cookie or empty hand, or through conventional inventory interaction methods such as [funnels](https://create.fandom.com/wiki/Andesite_Funnel) and [chutes](https://create.fandom.com/wiki/Chute). When broken, all stored cookies will be dropped.
+The cookie jar is used to store up to 512 [cookies](https://minecraft.wiki/w/Cookie) or [[estrogen chip cookies|Estrogen Chip Cookie]]. Cookie types cannot be mixed within a single cookie jar. It can be accessed by using (right-clicking) with a cookie or empty hand, or through conventional inventory interaction methods such as [funnels](https://create.fandom.com/wiki/Andesite_Funnel) and [chutes](https://create.fandom.com/wiki/Chute). When broken, all stored cookies will be dropped.
 
 It features [unique sounds for placing, inserting cookies, breaking, and hitting](#Sounds). This block was primarily programmed and contributed by [Naomi](https://naomieow.xyz), with major bug fixes and contributions by [TheRobbie73](https://github.com/TheRobbie73).
 
@@ -9,6 +9,13 @@ It features [unique sounds for placing, inserting cookies, breaking, and hitting
 | Ingredients | Recipe |
 | ----------- | ------ |
 | [Glass Pane](https://minecraft.wiki/w/Glass_Pane) +<br/>[Zinc Nugget](https://create.fandom.com/wiki/Zinc_Nugget) | ![Visualization of the cookie jar's crafting recipe](https://github.com/user-attachments/assets/2ec36f0b-dcf7-4684-8c7a-a455b894a8ed) |
+
+# Usage
+When used, one cookie or [[estrogen cookie|Estrogen Chip Cookie]] will be taken from the player's held item stack and inserted into the cookie jar. As long as one cookie of either type is in the cookie jar, only other cookies of that same type can be inserted. To access the stored cookies, use (right-click) the cookie jar with an empty hand, which will extract one of the stored cookies into the player's inventory. By default, up to 512 cookies can be inserted into the cookie jar before it is full. This is visually displayed through the cookie jar's block model. The cookie jar will refuse the insertion of new items if full.
+
+<img src="https://github.com/user-attachments/assets/4302f146-9d0e-4197-a750-e3f2d9eb80c3" width="33%" align="right">
+
+Alternatively, all conventional inventory interaction methods work to insert and extract items from the cookie jar. This includes [hoppers](https://minecraft.wiki/w/Hopper), [droppers](https://minecraft.wiki/w/Dropper), [funnels](https://create.fandom.com/wiki/Andesite_Funnel), [chutes](https://create.fandom.com/wiki/Chute), [ME systems](https://guide.appliedenergistics.org/1.20.1/ae2-mechanics/import-export-storage), [RS systems](https://refinedmods.com/refined-storage/input-and-output/getting-items-in-and-out.html#nav-getting-items-in-and-out), and more. This may be useful when compactly mass producing estrogen chip cookies without using other mods with mass single-item storage.
 
 # Texture
 The amount of stored cookies are displayed through nine states which use the stored cookie item model. Its [blockstate](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/blockstates/cookie_jar.json), [block model](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/models/block/cookie_jar/cookie_jar.json), [item model](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/models/item/cookie_jar.json), and [textures](https://github.com/MayaqqDev/Estrogen/tree/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/textures/block/cookie_jar) are linked respectively.

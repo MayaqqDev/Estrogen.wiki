@@ -17,6 +17,8 @@ When used, one cookie or [[estrogen cookie|Estrogen Chip Cookie]] will be taken 
 
 Alternatively, all conventional inventory interaction methods work to insert and extract items from the cookie jar. This includes [hoppers](https://minecraft.wiki/w/Hopper), [droppers](https://minecraft.wiki/w/Dropper), [funnels](https://create.fandom.com/wiki/Andesite_Funnel), [chutes](https://create.fandom.com/wiki/Chute), [ME systems](https://guide.appliedenergistics.org/1.20.1/ae2-mechanics/import-export-storage), [RS systems](https://refinedmods.com/refined-storage/input-and-output/getting-items-in-and-out.html#nav-getting-items-in-and-out), and more. This may be useful when compactly mass producing estrogen chip cookies without using other mods with mass single-item storage.
 
+When broken, all items within the cookie jar will be dropped as individual items, along with the cookie jar itself.
+
 # Texture
 The amount of stored cookies are displayed through nine states which use the stored cookie item model. Its [blockstate](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/blockstates/cookie_jar.json), [block model](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/models/block/cookie_jar/cookie_jar.json), [item model](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/models/item/cookie_jar.json), and [textures](https://github.com/MayaqqDev/Estrogen/tree/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/textures/block/cookie_jar) are linked respectively.
 

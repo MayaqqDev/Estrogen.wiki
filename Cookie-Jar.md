@@ -11,7 +11,7 @@ It features [unique sounds for placing, inserting cookies, breaking, and hitting
 | [Glass Pane](https://minecraft.wiki/w/Glass_Pane) +<br/>[Zinc Nugget](https://create.fandom.com/wiki/Zinc_Nugget) | ![Visualization of the cookie jar's crafting recipe](https://github.com/user-attachments/assets/2ec36f0b-dcf7-4684-8c7a-a455b894a8ed) |
 
 # Usage
-When used, one cookie or [[estrogen cookie|Estrogen Chip Cookie]] will be taken from the player's held item stack and inserted into the cookie jar. As long as one cookie of either type is in the cookie jar, only other cookies of that same type can be inserted. To access the stored cookies, use (right-click) the cookie jar with an empty hand, which will extract one of the stored cookies into the player's inventory. By default, up to 512 cookies can be inserted into the cookie jar before it is full. This is visually displayed through the cookie jar's block model. The cookie jar will refuse the insertion of new items if full.
+When used, one cookie or [[estrogen chip cookie|Estrogen Chip Cookie]] will be taken from the player's held item stack and inserted into the cookie jar. As long as one cookie of either type is in the cookie jar, only other cookies of that same type can be inserted. To access the stored cookies, use (right-click) the cookie jar with an empty hand, which will extract one of the stored cookies into the player's inventory. By default, up to 512 cookies can be inserted into the cookie jar before it is full. This is visually displayed through the cookie jar's block model. The cookie jar will refuse the insertion of new items if full.
 
 <img src="https://github.com/user-attachments/assets/4302f146-9d0e-4197-a750-e3f2d9eb80c3" width="33%" align="right">
 
@@ -45,7 +45,7 @@ The cookie insertion sound effect pitch varies depending on how full the cookie 
 # Advancements
 | Icon | Advancement | In-game description | Actual requirements |
 | ---- | ----------- | ------------------- | ------------------- |
-| ![Representation of the advancement in-game](https://github.com/user-attachments/assets/2057ff4e-02fd-48ae-b4a5-0361c884a628) | Accept & Continue | This mod requires cookies to work properly. Please inset the into the jar | Insert a cookie or [[estrogen cookie\|Estrogen Cookie]] into the jar. |
+| ![Representation of the advancement in-game](https://github.com/user-attachments/assets/2057ff4e-02fd-48ae-b4a5-0361c884a628) | Accept & Continue | This mod requires cookies to work properly. Please inset the into the jar | Insert a cookie or [[estrogen chip cookie\|Estrogen Chip Cookie]] into the jar. |
 
 
 # History

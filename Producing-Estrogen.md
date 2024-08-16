@@ -50,7 +50,7 @@ As seen above, centrifuges can be chained together to increase the production sp
 # The Summit
 Congratulations! You have successfully produced estrogen! 🎉
 
-With this, you can dump it into a bucket to place it in your world, spout it onto a cookie to create [[estrogen pills|Estrogen Pills]], bake a delicious [[estrogen cookie|Estrogen Cookie]] and [[play some tunes|Soundtrack]], discover [[a new way to traverse|Dashing]] the world, achieve self-realization, and much more.
+With this, you can dump it into a bucket to place it in your world, spout it onto a cookie to create [[estrogen pills|Estrogen Pills]], bake a delicious [[estrogen cookie|Estrogen Chip Cookie]] and [[play some tunes|Soundtrack]], discover [[a new way to traverse|Dashing]] the world, achieve self-realization, and much more.
 
 ![Showcasing various essential recipes and items that utilize liquid estrogen](https://github.com/user-attachments/assets/8cc56091-f726-4263-a3ec-4d109c1150a5)
 

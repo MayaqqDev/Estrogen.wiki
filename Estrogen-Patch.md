@@ -12,3 +12,6 @@ The estrogen patch provides a long-term method of obtaining [[Girl Power]].
 | Ingredients | Recipe |
 | ----------- | ------ |
 | Estrogen Patch +<br/>[[Liquid Estrogen]] | ![Visualization of the estrogen patch's spouting recipe](https://github.com/user-attachments/assets/63a977c7-ea80-47f4-b817-d086f9093d2a) |
+
+# Texture
+The texture used by the estrogen patch was made by [Falkory](https://ko-fi.com/falkory). Its texture can be found in the repository [here](https://github.com/MayaqqDev/Estrogen/blob/18f3c99196a0e049f4fb527b8b8633c28c1de544/common/src/main/resources/assets/estrogen/textures/item/estrogen_patches.png).

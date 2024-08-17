@@ -1,5 +1,7 @@
 <img alt="Visualization of the estrogen patch" src="https://github.com/user-attachments/assets/5922f195-3934-4d9f-b2e7-8e918c43fe08" width="200" align="right">
 
+The estrogen patch provides a long-term method of obtaining [[Girl Power]].
+
 # Obtaining
 ### Sequenced Assembly
 | Ingredients | Recipe |

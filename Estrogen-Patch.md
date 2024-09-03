@@ -1,6 +1,6 @@
 <img alt="Visualization of the estrogen patch" src="https://github.com/user-attachments/assets/5922f195-3934-4d9f-b2e7-8e918c43fe08" width="200" align="right">
 
-The estrogen patch provides a long-term method of obtaining [[Girl Power]].
+The estrogen patch provides a long-term method of obtaining [[Girl Power]]. While worn, its estrogen count will slowly be depleted. Once empty, it must be refilled [using a spout](#spouting)
 
 # Obtaining
 ### Sequenced Assembly

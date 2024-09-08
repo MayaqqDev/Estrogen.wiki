@@ -1,4 +1,4 @@
-This mod features a complete soundtrack, including a jukebox disc and ambient music, in the style of [Lena Raine's](https://lena.fyi/) *[Celeste](https://www.celestegame.com)*, and both her and [C418's](https://c418.org)*
+This mod features a complete soundtrack, including a jukebox disc and ambient music, in the style of [Lena Raine's](https://lena.fyi/) *[Celeste](https://www.celestegame.com)*, and both her and [C418's](https://c418.org)
  contributions to *[Minecraft](https://www.minecraft.net)*. It was composed and produced by [erora](https://erora.live) in early 2024, and distributed [to many streaming services](https://album.link/s/1mI32oeZ5AVsyVAftq2crM).
 
 ### Music Disc

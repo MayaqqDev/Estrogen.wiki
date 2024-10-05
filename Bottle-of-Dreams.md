@@ -5,7 +5,7 @@ The bottle of dreams is the item representation of the [[dream block|Dream Block
 A [deployer](https://create.fandom.com/wiki/Deployer) with empty glass bottles can be used to automate the collection of bottles of dreams from active dream blocks. The active dream block will be consumed, filling an empty glass bottle in the process.
 
 # Obtaining
-### Bottling
+### In-world Bottling
 | Ingredients | Recipe |
 | ----------- | ------ |
 | [[Dream Block]] +<br/>[Glass Bottle](https://minecraft.wiki/w/Glass_Bottle) | Use an empty bottle on an active dream block. |

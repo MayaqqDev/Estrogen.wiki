@@ -1,6 +1,6 @@
 <img alt="Visualization of the bottle of dreams" src="https://github.com/user-attachments/assets/a80c86ff-680e-498b-a4e3-822995e62897" width="200" align="right">
 
-The bottle of dreams is the item representation of the [[dream block|Dream Block]]. It is stackable to 64. Upon being used on a block, an active dream block is placed on the block, returning the emptied glass bottle to the inventory. It cannot be crafted, instead being obtained through right-clicking an active dream block with an empty [glass bottle](https://minecraft.wiki/w/Glass_Bottle).
+The bottle of dreams is the item representation of the [[dream block|Dream Block]]. It is stackable to 64. Upon being used on a block, an active dream block is placed on the block, returning the emptied glass bottle to the inventory. It cannot be crafted, instead being obtained through using an empty [glass bottle](https://minecraft.wiki/w/Glass_Bottle) on an active dream block.
 
 A [deployer](https://create.fandom.com/wiki/Deployer) with empty glass bottles can be used to automate the collection of bottles of dreams from active dream blocks. The active dream block will be consumed, filling an empty glass bottle in the process.
 

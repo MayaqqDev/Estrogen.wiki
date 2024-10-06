@@ -1,4 +1,5 @@
-This guide assumes that you already understand the fundamentals of Create. If you're new to Create, [give this video a watch](https://youtu.be/bf4viR2cF1A)!
+> [!NOTE]
+> This guide assumes that you already understand the fundamentals of Create. If you're new to Create, [give this video a watch](https://youtu.be/bf4viR2cF1A)!
 
 Due to the complexity of Create: Estrogen and Create itself, we recommend the use of a recipe viewer such as [EMI](https://modrinth.com/mod/emi). Recipes will be presented as required, however there's much more to offer to the mod than what's outlined in this guide.
 

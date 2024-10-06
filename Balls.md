@@ -17,7 +17,7 @@ The texture used by the estrogen pill was made by [Falkory](https://ko-fi.com/fa
 # Advancements
 | Icon | Advancement | In-game description | Actual requirements |
 | ---- | ----------- | ------------------- | ------------------- |
-| ![Representation of the advancement in-game](https://github.com/user-attachments/assets/04c23354-f36b-4ef2-8b35-f6e41c6ce05c) | Hehe | What happens when you split the Slime and the Balls? | Have an balls in the inventory. |
+| ![Representation of the advancement in-game](https://github.com/user-attachments/assets/04c23354-f36b-4ef2-8b35-f6e41c6ce05c) | Hehe | What happens when you split the Slime and the Balls? | Have balls in the inventory. |
 
 # History
 | Version | Changes |

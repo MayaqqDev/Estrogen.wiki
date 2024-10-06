@@ -2,7 +2,7 @@
 
 Balls are an ingredient for future use in [[testosterone|Testosterone]] production. It is a byproduct from melting slime.
 
-They can be used in the [potato cannon](https://create.fandom.com/wiki/Potato_Cannon) to cause 2.5 hearts of damage and inflict [nausea](https://minecraft.wiki/w/Nausea) for five seconds. Balls take 15 ticks to reload, and are shot with a velocity of 1.25, causing 0.05 knockback.
+Balls can be used as ammo in the [potato cannon](https://create.fandom.com/wiki/Potato_Cannon), causing 5 damage and inflicting [nausea](https://minecraft.wiki/w/Nausea) for 5 seconds. They take 15 ticks to reload, and are shot at a velocity of 1.25 blocks, causing 0.05 blocks of knockback.
 
 # Obtaining
 ### Mixing
@@ -23,3 +23,7 @@ The texture used by the estrogen pill was made by [Falkory](https://ko-fi.com/fa
 | Version | Changes |
 | ------- | ------- |
 | 1.0.0   | Released with the mod. |
+
+# Trivia
+
+balls are based onm., balls

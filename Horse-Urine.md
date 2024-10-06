@@ -1,12 +1,15 @@
-<img alt="Visualization of the horse urine bucket, as well as horse urine in a 2x2 fluid tank" src="https://github.com/user-attachments/assets/73c1ac28-b95a-4f7b-a55a-9d78e460ea04" width="200" align="right">
+<img alt="Visualization of the horse urine bucket, as well as horse urine in a 2x2 fluid tank" src="https://github.com/user-attachments/assets/ac8ad3f4-f67d-41d9-b0dc-b5f32974a75a" width="200" align="right">
 
-Horse urine
+Horse urine is where every [estrogen production line begins](https://github.com/MayaqqDev/Estrogen/wiki/Producing-Estrogen). It exists as a fluid that can be stored in a [fluid tank](https://create.fandom.com/wiki/Fluid_Tank), bucket, or glass bottle.
 
 # Obtaining
 ### In-game interaction
 | Ingredients | Recipe |
 | ----------- | ------ |
 | [Glass Bottle](https://minecraft.wiki/w/Glass_Bottle) +<br/> [Horse](https://minecraft.wiki/w/Horse) | ![Visualization of the horse urine bottle's in-game interaction](https://github.com/user-attachments/assets/a304c3fb-2640-43df-b361-25a577983147) |
+
+> [!TIP]
+> A [deployer](https://create.fandom.com/wiki/Deployer) can be used to automate this recipe.
 
 ### Draining
 | Ingredients | Recipe |

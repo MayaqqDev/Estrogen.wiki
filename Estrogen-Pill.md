@@ -4,6 +4,8 @@ The estrogen pill gives the player [[Girl Power]] for five minutes upon consumpt
 
 It is considered a snack, meaning that the player eats it faster than conventional foods. The [[estrogen pill box|Estrogen Pill Box]] can be used to compact nine estrogen pills into one block.
 
+Estrogen pills can be used as ammo in the [potato cannon](https://create.fandom.com/wiki/Potato_Cannon), causing 3 damage and inflicting [[Girl Power]] for 10 seconds. They take 8 ticks to reload, and are shot at a velocity of 1.5 blocks, causing 0.3 blocks of knockback.
+
 # Obtaining
 ### Spouting
 | Ingredients | Recipe |

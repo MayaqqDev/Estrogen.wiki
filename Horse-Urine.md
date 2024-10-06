@@ -1,6 +1,6 @@
 <img alt="Visualization of the horse urine bucket, as well as horse urine in a 2x2 fluid tank" src="https://github.com/user-attachments/assets/ac8ad3f4-f67d-41d9-b0dc-b5f32974a75a" width="200" align="right">
 
-Horse urine is where every [estrogen production line begins](https://github.com/MayaqqDev/Estrogen/wiki/Producing-Estrogen). It exists as a fluid that can be stored in a [fluid tank](https://create.fandom.com/wiki/Fluid_Tank), bucket, or glass bottle.
+Horse urine is where every successful [estrogen production line begins](https://github.com/MayaqqDev/Estrogen/wiki/Producing-Estrogen). It exists as a fluid that can be stored in a [fluid tank](https://create.fandom.com/wiki/Fluid_Tank), bucket, or glass bottle. It must first be extracted from a horse manually or by using a [deployer](https://create.fandom.com/wiki/Deployer). There is no cooldown between "milking" a horse, but please be courteous of the horse's feelings!
 
 # Obtaining
 ### In-game interaction

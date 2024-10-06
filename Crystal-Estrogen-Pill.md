@@ -4,6 +4,8 @@ The crystal estrogen pill is an upgraded form of [[estrogen pill|Estrogen Pill]]
 
 Unlike the estrogen pill, there is no [[estrogen pill box|Estrogen Pill Box]] that works for crystal estrogen pills. This feature is likely to be removed in a future release.
 
+Crystal Estrogen pills can be used as ammo in the [potato cannon](https://create.fandom.com/wiki/Potato_Cannon), causing 3 damage and inflicting [[Girl Power II]] for 15 seconds. They take 8 ticks to reload, and are shot at a velocity of 1.5 blocks, causing 0.3 blocks of knockback.
+
 # Obtaining
 ### Spouting
 | Ingredients | Recipe |

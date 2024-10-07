@@ -5,14 +5,18 @@
   - [[Centrifuge]]
   - [[Cookie Jar]]
   - [[Estrogen Pill Box]]
-  - [[Dream Block]]
   - [[Dormant Dream Block]]
+  - [[Dream Block]]
+  - [[Maple Wool]]
 * Items
   - [[Estrogen Pill]]
   - [[Crystal Estrogen Pill]]
   - [[Estrogen Chip Cookie]]
   - [[Estrogen Patch]]
   - [[Bottle of Dreams]]
+  - [[Moth Fuzz]]
+  - [[Thigh Highs]]
+  - [[Used List Filter]]
   - [[Balls]]
 * Fluids
   - [[Horse Urine]]
@@ -21,6 +25,8 @@
   - [[Molten Slime]]
   - [[Liquid Estrogen]]
   - [[Testosterone Mixture]]
+* Entities
+  - [[Rosy Maple Moth]]
 * Concepts
   - [[Girl Power]]
   - [[Dashing]]

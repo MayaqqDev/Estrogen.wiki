@@ -13,6 +13,7 @@
   - [[Crystal Estrogen Pill]]
   - [[Estrogen Chip Cookie]]
   - [[Estrogen Patch]]
+  - [[Gender Change Potion]]
   - [[Bottle of Dreams]]
   - [[Moth Fuzz]]
   - [[Thigh Highs]]

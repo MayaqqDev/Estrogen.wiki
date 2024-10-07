@@ -20,6 +20,11 @@ The horse urine bottle can be [consumed](#Usage), however we do not recommend do
 | ----------- | ------ |
 | Horse Urine Bottle | ![Visualization of the horse urine's draining recipe](https://github.com/user-attachments/assets/70b8ef0e-d0d6-4a0f-9431-74757e661c76) |
 
+### Spouting
+| Ingredients | Recipe |
+| ----------- | ------ |
+| Horse Urine | ![Visualization of the horse urine bucket's spouting recipe](https://github.com/user-attachments/assets/7de18ed1-1c79-41f3-b45f-cbdd9a1de0ca) |
+
 # Usage
 To drink a horse urine bottle, press and hold use while it is selected in the hotbar. Drinking one restores 1 [hunger](https://minecraft.wiki/w/Hunger) and 1 hunger [saturation](https://minecraft.wiki/w/Hunger#Mechanics) and returns a [glass bottle](https://minecraft.wiki/w/Glass_bottle). Consuming the item also inflicts 5 seconds of [poison](https://minecraft.wiki/w/Poison).
 

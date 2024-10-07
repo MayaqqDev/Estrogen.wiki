@@ -1,0 +1,3 @@
+<img alt="Visualization of the used list filter" src="https://github.com/user-attachments/assets/99ea9b8e-9363-4006-ae77-36ee02dd2ee2" width="200" align="right">
+
+The used list filter is a byproduct of using a [list filter](https://create.fandom.com/wiki/Filter) to create [[filtrated horse urine|Filtrated Horse Urine]]. It cannot be used as an input filter, or to filtrate [[horse urine|Horse Urine]] again, until washed using a [spout](https://create.fandom.com/wiki/Spout) with water.

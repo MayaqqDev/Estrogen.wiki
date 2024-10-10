@@ -1,4 +1,4 @@
-<img alt="Visualization of the horse urine bucket, as well as horse urine in a 2x2 fluid tank" src="https://github.com/user-attachments/assets/ac8ad3f4-f67d-41d9-b0dc-b5f32974a75a" width="200" align="right">
+<img alt="Visualization of horse urine in a 2x2 fluid tank, the horse urine bucket, and bottle of horse urine" src="https://github.com/user-attachments/assets/ac8ad3f4-f67d-41d9-b0dc-b5f32974a75a" width="200" align="right">
 
 Horse urine is where every successful [estrogen production line begins](https://github.com/MayaqqDev/Estrogen/wiki/Producing-Estrogen). It exists as a fluid that can be stored in a [fluid tank](https://create.fandom.com/wiki/Fluid_Tank), bucket, or glass bottle.
 

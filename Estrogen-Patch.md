@@ -1,6 +1,6 @@
 <img alt="Visualization of the estrogen patch" src="https://github.com/user-attachments/assets/5922f195-3934-4d9f-b2e7-8e918c43fe08" width="200" align="right">
 
-The estrogen patch provides a long-term reusable method of obtaining [[Girl Power]]. While worn on the player's thigh, its estrogen count will slowly be depleted by `1mb` per every `300` ticks, while giving the player Girl Power I for as long as the patch isn't empty. Once empty, it must be refilled [using a spout](#spouting) with [[Liquid Estrogen]].
+The estrogen patch provides a long-term reusable method of obtaining [[Girl Power]], storing up to 1000 millibuckets of [[liquid estrogen|Liquid Estrogen]]. While worn on the player's thigh, its estrogen count will slowly be depleted by 1 millibuckets per every 72 ticks, while giving the player Girl Power I for as long as the patch isn't empty. This means that a full estrogen patch will provide Girl Power for one hour. Once empty, it must be refilled [using a spout](#spouting) with liquid estrogen.
 
 Prior to version `4.2.0` of Create: Estrogen, estrogen patches were stackable to obtain up to Girl Power IV, which lasted indefinitely while equipped. Now, they must be refilled periodically be default, while the old behavior can be recreated using the [[estrogen patch configuration options|Configuration]]. 
 

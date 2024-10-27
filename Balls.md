@@ -22,6 +22,7 @@ The texture used by the estrogen pill was made by [Falkory](https://ko-fi.com/fa
 # History
 | Version | Changes |
 | ------- | ------- |
+| 4.3.0   | Balls can now be fired from the [potato cannon](https://create.fandom.com/wiki/Potato_Cannon). |
 | 1.0.0   | Released with the mod. |
 
 # Trivia

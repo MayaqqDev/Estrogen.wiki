@@ -8,7 +8,7 @@ Unlike [[horse urine|Horse Urine]], filtrated horse urine cannot be stored in a 
 ### Mixing
 | Ingredients | Recipe | Result |
 | ----------- | ------ | ------ |
-| [[Horse Urine]] +<br/> [List Filter](https://create.fandom.com/wiki/Filter) | ![Visualization of the filtrated horse urine's mixing interaction](https://github.com/user-attachments/assets/43813820-a2ea-40fb-bfa0-7de839709d1b) | Filtrated Horse Urine +<br/> [[Used List Filter]] |
+| [[Horse Urine]] +<br/> [List Filter](https://create.fandom.com/wiki/Filter) | ![Visualization of the filtrated horse urine's mixing interaction](https://github.com/user-attachments/assets/43813820-a2ea-40fb-bfa0-7de839709d1b)
 
 ### Spouting
 | Ingredients | Recipe |

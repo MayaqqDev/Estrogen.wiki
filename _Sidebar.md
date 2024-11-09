@@ -26,6 +26,7 @@
   - [[Molten Slime]]
   - [[Liquid Estrogen]]
   - [[Testosterone Mixture]]
+  - [[Gender Fluid]]
 * Entities
   - [[Rosy Maple Moth]]
 * Concepts
